@@ -47524,5 +47524,36 @@
     "fileSize": "2.1 GB",
     "version": "Final",
     "_torrentUrl": "https://erotorrent.org/index.php?do=download&id=10243"
+  },
+  "https://erotorrent.org/adventure/6563-twiwood-tales.html": {
+    "title": "Twiwood Tales",
+    "uris": [
+      "magnet:?xt=urn:btih:e837cce2fc020a1d255627658f45b047eafe91b6&dn=Twiwood%20Tales&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce"
+    ],
+    "uploadDate": "2026-11-17 00:00",
+    "fileSize": "6.31 GB",
+    "version": "v1.0.12",
+    "_torrentUrl": "https://erotorrent.org/index.php?do=download&id=10246"
+  },
+  "https://erotorrent.org/simulator/6559-impact-hotel-world.html": {
+    "title": "Impact Hotel World",
+    "uris": [
+      "https://pixeldrain.com/u/MtLg75qy",
+      "https://pixeldrain.com/u/DVEwQbKX"
+    ],
+    "uploadDate": "2026-04-17 00:00",
+    "fileSize": "986 MB",
+    "version": "0.67",
+    "_torrentUrl": null
+  },
+  "https://erotorrent.org/simulator/6562-egg-maiden.html": {
+    "title": "Egg Maiden",
+    "uris": [
+      "https://pixeldrain.com/u/hoC7hJH6"
+    ],
+    "uploadDate": "2026-12-18 00:00",
+    "fileSize": "3.53 GB",
+    "version": "1.13.2",
+    "_torrentUrl": null
   }
 }
